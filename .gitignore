@@ -6,7 +6,7 @@ playwright-report/
 test-results/
 report-dashboard/test-reports-history*/
 report-dashboard/test*/
-report-dashboard/dashboard.html
+report-dashboard/*.html
 
 
 # Certificates & Secrets
