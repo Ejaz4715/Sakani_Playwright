@@ -3,7 +3,8 @@
     "sapaPortalUrl": "https://pre-sakani-partners.housingapps.sa/auth",
     "userPortalUrl": "https://pre-sakani.housingapps.sa",
     "adminPortalUrl": "https://pre-sakani-admin.housingapps.sa/auth",
-    "sayalUrl": "https://test-sayal.housingapps.sa/auth/Login"
+    "sayalUrl": "https://test-sayal.housingapps.sa/auth/Login",
+    "cmsUrl": "https://pre-sakani-admin.housingapps.sa/cms_portal/sign_in"
   },
   "services": {
     "offplan-booking": {
@@ -354,6 +355,14 @@
       "beneWithCertificate": {
         "userId": "1070001592"
       }
+    },
+     "update-sakani-services-page": {
+      "adminEmailCms": "sakani.cms@oivan.com",
+      "adminPasswordCms": "1234Abcd"
+    },
+     "update-balady-plus-url": {
+      "projectName": "مشروع مساكن طيبة المدائن",
+      "megaProjectName": "ضاحية احسان"
     }
   }
 }
