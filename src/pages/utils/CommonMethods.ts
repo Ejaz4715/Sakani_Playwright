@@ -53,6 +53,30 @@ export class CommonMethods {
     await element.click();
   }
 
+  async clickIfAriaChecked(elementObject: Element) {
+    const element = this.getElement(elementObject);
+
+    if ((await element.getAttribute('aria-checked')) === 'true') {
+      await element.click();
+    }
+  }
+  async clickIfAriaNotChecked(elementObject: Element) {
+    const element = this.getElement(elementObject);
+
+    if ((await element.getAttribute('aria-checked')) === 'false') {
+      await element.click();
+    }
+  }
+  async verifyIsSelected(elementObject: Element) {
+    const element = this.getElement(elementObject);
+
+    await expect(element).toHaveAttribute('aria-selected', 'true');
+  }
+
+  async scrollToElement(elementObject: Element) {
+    await this.getElement(elementObject).scrollIntoViewIfNeeded();
+  }
+
   async hoverElement(elementObject: Element) {
     const element = this.getElement(elementObject);
 
@@ -64,6 +88,11 @@ export class CommonMethods {
     const element = this.getElement(elementObject);
 
     await expect(element).toBeVisible();
+  }
+  async verifySoftElementVisible(elementObject: Element) {
+    const element = this.getElement(elementObject);
+
+    await expect.soft(element).toBeVisible();
   }
   async verifyElementNotVisible(elementObject: Element) {
     const element = this.getElement(elementObject);
@@ -111,4 +140,5 @@ export class CommonMethods {
       exact: locatorDefinition.exact,
     });
   }
+
 }

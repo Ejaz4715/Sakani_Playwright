@@ -52,6 +52,8 @@ import { UserManagementPage } from '@pages/UserManagementPage';
 import { CreatingAnAdvertisingCampaignPage } from '@pages/CreatingAnAdvertisingCampaignPage';
 import { SelfConstructionPage } from '@pages/SelfConstructionPage';
 import { UserLoyaltyPage } from '@pages/UserLoyaltyPage';
+import { UpdateSakaniServicesPage } from '@pages/UpdateSakaniServicesPage';
+import { UpdateBaladyPlusUrlPage } from '@pages/UpdateBaladyPlusUrlPage';
 
 export class WebApp {
   page: Page;
@@ -108,6 +110,8 @@ export class WebApp {
   commonMethods: InstanceType<typeof CommonMethods>;
   selfConstructionPage: InstanceType<typeof SelfConstructionPage>;
   userLoyaltyPage: InstanceType<typeof UserLoyaltyPage>;
+  updateSakaniServicesPage: InstanceType<typeof UpdateSakaniServicesPage>;
+  updateBaladyPlusUrlPage: InstanceType<typeof UpdateBaladyPlusUrlPage>;
 
   constructor(page: Page) {
     this.page = page;
@@ -214,6 +218,8 @@ export class WebApp {
     this.commonMethods = new CommonMethods(page);
     this.selfConstructionPage = new SelfConstructionPage(page);
     this.userLoyaltyPage = new UserLoyaltyPage(page);
+    this.updateSakaniServicesPage = new UpdateSakaniServicesPage(page);
+    this.updateBaladyPlusUrlPage = new UpdateBaladyPlusUrlPage(page);
   }
 }
 
