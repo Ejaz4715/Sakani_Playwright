@@ -271,9 +271,7 @@ export class AdminProjectPage {
 
   async fillProjectLicenseDate(date: string) {
     await this.page
-      .getByRole(AdminProjectObjects.projectLicenseDate.role, {
-        name: AdminProjectObjects.projectLicenseDate.name,
-      })
+      .locator(AdminProjectObjects.projectLicenseDate.xpath)
       .fill(date);
   }
 
@@ -321,9 +319,7 @@ export class AdminProjectPage {
 
   async fillDeedDate(date: string) {
     await this.page
-      .getByRole(AdminProjectObjects.deedDate.role, {
-        name: AdminProjectObjects.deedDate.name,
-      })
+      .locator(AdminProjectObjects.deedDate.xpath)
       .fill(date);
   }
 

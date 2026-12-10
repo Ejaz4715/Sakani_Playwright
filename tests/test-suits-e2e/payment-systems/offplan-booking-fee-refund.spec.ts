@@ -9,7 +9,7 @@ const SERVICE = 'offplan-booking';
 const readServiceData = () => DataHelper.readData().services[SERVICE];
 const readEnvironments = () => DataHelper.readData().environments;
 test.describe('Offplan booking fees refund', () => {
-  test('TC-01 Admin creates new offplan Moh land project', { annotation: [{ product: Products.Marketplace, type: 'critical' }] as any }, async ({ page }) => {
+  test('TC-01 Admin creates new offplan Moh land project - refund', { annotation: [{ product: Products.Marketplace, type: 'critical' }] as any }, async ({ page }) => {
     await logStep('Step 00: Read data from json relative to the service');
     const data = readServiceData();
     const environments = readEnvironments();
@@ -182,7 +182,7 @@ test.describe('Offplan booking fees refund', () => {
     }
   );
 
-  test('TC-03 Developer approves sales contract of project  - Offplan Moh Land - refund)', { annotation: [{ product: Products.Marketplace, type: 'critical' }] as any }, async ({ page }) => {
+  test('TC-03 Developer approves sales contract of project  - Offplan Moh Land - refund', { annotation: [{ product: Products.Marketplace, type: 'critical' }] as any }, async ({ page }) => {
     await logStep('Step 00: Read data from json relative to the service');
     const app = new WebApp(page);
     const data = readServiceData();

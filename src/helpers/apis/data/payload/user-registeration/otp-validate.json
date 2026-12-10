@@ -1,0 +1,10 @@
+{
+  "data": {
+    "attributes": {
+      "user_identity_number": "national_id_number",
+      "otp": "1234",
+      "id": "otp_uuid"
+    }
+  },
+  "recaptcha_auth_token": "recaptcha_auth_token"
+}

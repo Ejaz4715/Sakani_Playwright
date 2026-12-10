@@ -122,8 +122,7 @@ export const AdminProjectObjects = {
     name: 'رقم ترخيص المشروع',
   },
   projectLicenseDate: {
-    role: 'textbox',
-    name: 'تاريخ ترخيص المشروع',
+  xpath:"//app-gregorian-datepicker[@formcontrolname='license_date']/descendant::input[1]"
   },
   escrowAccountName: {
     role: 'textbox',
@@ -147,8 +146,7 @@ export const AdminProjectObjects = {
     name: 'المدينة المصدر منها الصك (بالإنجليزية)',
   },
   deedDate: {
-    role: 'textbox',
-    name: 'DD/MM/YYYY',
+   xpath:"//app-gregorian-datepicker[@formcontrolname='land_delivery_date']/descendant::input[1]"
   },
   saveButton: {
     role: 'button',
