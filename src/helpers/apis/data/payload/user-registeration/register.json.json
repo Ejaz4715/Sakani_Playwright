@@ -1,0 +1,16 @@
+{
+  "data": {
+    "attributes": {
+      "full_name": "full_name",
+      "nationality": "العربية السعودية",
+      "email": "email_address",
+      "phone_number": "phone_number",
+      "otp_uuid": "otp_uuid",
+      "encrypted_national_id_number": "encrypted_national_id_number",
+      "is_email_verified": false,
+      "is_iam_register": true,
+      "national_id_number": "national_id_number"
+    }
+  },
+  "iam_token": "recaptcha_auth_token"
+}

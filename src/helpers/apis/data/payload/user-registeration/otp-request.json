@@ -1,0 +1,12 @@
+{
+  "data": {
+    "attributes": {
+      "user_identity_number": "national_id_number",
+      "user_type": "beneficiary",
+      "otp_action": "verify_phone_number",
+      "iam_token": "iam_token",
+      "phone_number": "phone_number"
+    }
+  },
+  "recaptcha_auth_token": "recaptcha_auth_token"
+}
