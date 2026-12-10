@@ -40,12 +40,10 @@ export class UserLoyaltyPage {
   }
 
   async selectCreditCardPaymentRadio() {
-    await this.page.waitForLoadState('networkidle').catch(() => {});
-    const radioButton = await this.page.getByRole(UserLoyaltyObjects.creditCardPaymentRadio.role, {
-      name: UserLoyaltyObjects.creditCardPaymentRadio.name,
-    });
+    // await this.page.waitForLoadState('networkidle').catch(() => {});
+    const radioButton = await this.page.locator(UserLoyaltyObjects.creditCardPaymentRadio.xpath);
     await radioButton.waitFor({ state: 'visible', timeout: 10000 }).catch(() => {});
-    await radioButton.check();
+    await radioButton.click();
   }
 
   async clickContinuePayment() {

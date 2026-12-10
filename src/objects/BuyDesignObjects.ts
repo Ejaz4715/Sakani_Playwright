@@ -19,7 +19,7 @@ export const BuyDesignObjects = {
 		role: "combobox"
 	},
 	designCrewOption: {
-		role: "option", name: "Basil Designer name Testa"
+		role: "option", name: "TestCrew test"
 	},
 	viewDesignProfileText: {
 		text: "عرض ملف تعريف التصميم"

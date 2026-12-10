@@ -10,5 +10,8 @@ export const UnitBookingObjects = {
   madaPaymentTitle: {
     title: "الدفع بواسطة مدى"
   },
+  continueToSavePaymentButton: {
+    xpath:"//button[@id='payNowBtn']"
+  }
 } as const;
 
