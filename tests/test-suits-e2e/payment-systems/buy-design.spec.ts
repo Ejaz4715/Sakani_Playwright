@@ -10,13 +10,13 @@ const readServiceData = () => DataHelper.readData().services[SERVICE];
 const readEnvironments = () => DataHelper.readData().environments;
 
 test.describe('Order design', () => {
-  test('TC-01 User buys a design (only design option)', { annotation: [{ product: Products.SelfConstruction, type: 'critical' }] as any }, async ({ page }) => {
+  test('TC-01 User buys a design only design option', { annotation: [{ product: Products.SelfConstruction, type: 'critical' }] as any }, async ({ page }) => {
     await logStep('Step 00: Read data from json relative to the service');
     const app = new WebApp(page);
     const data = readServiceData();
     const environments = readEnvironments();
 
-    const userId = data['with-fitting'].userId;
+    const userId = data['only-design'].userId;
     const userPortalUrl = environments.userPortalUrl;
 
     await logStep('Step 01: Open user portal');
@@ -54,7 +54,7 @@ test.describe('Order design', () => {
     await designApp.buyDesignPage.verifyPaymentSuccess();
   });
 
-  test('TC-02 Admin adds an Moh land project (design only)', { annotation: [{ product: Products.SelfConstruction, type: 'critical' }] as any }, async ({ page }) => {
+  test('TC-02 Admin adds an Moh land project - design with fitting', { annotation: [{ product: Products.SelfConstruction, type: 'critical' }] as any }, async ({ page }) => {
     await logStep('Step 00: Read test data relative to the service');
     const app = new WebApp(page);
     const environment = readEnvironments();
@@ -157,7 +157,7 @@ test.describe('Order design', () => {
     await app.adminProjectPage.validateProjectSavedToastMessage();
   });
 
-  test('TC-02 User books moh land unit (design only)', { annotation: [{ product: Products.SelfConstruction, type: 'critical' }] as any }, async ({ page }) => {
+  test('TC-02 User books moh land unit - design with fitting', { annotation: [{ product: Products.SelfConstruction, type: 'critical' }] as any }, async ({ page }) => {
     await logStep('Step 00: Read test data relative to the service');
     const app = new WebApp(page);
     const data = readServiceData();
@@ -192,7 +192,7 @@ test.describe('Order design', () => {
     await expect(page.getByText('تهانينا!')).toBeVisible();
   });
 
-  test('TC-03 User buys a design (design with fitting option)', { annotation: [{ product: Products.SelfConstruction, type: 'critical' }] as any }, async ({ page }) => {
+  test('TC-03 User buys a design with fitting option', { annotation: [{ product: Products.SelfConstruction, type: 'critical' }] as any }, async ({ page }) => {
     await logStep('Step 00: Read data from json relative to the service');
     const app = new WebApp(page);
     const data = readServiceData();
@@ -247,7 +247,7 @@ test.describe('Order design', () => {
     await designApp.buyDesignPage.verifyPaymentSuccess();
   });
 
-  test('TC-04 Admin adds Moh land project (design with fitting)', { annotation: [{ product: Products.SelfConstruction, type: 'critical' }] as any }, async ({ page }) => {
+  test('TC-04 Admin adds Moh land project - design with fitting and building permit', { annotation: [{ product: Products.SelfConstruction, type: 'critical' }] as any }, async ({ page }) => {
     await logStep('Step 00: Read test data relative to the service');
     const app = new WebApp(page);
     const environment = readEnvironments();
@@ -350,12 +350,12 @@ test.describe('Order design', () => {
     await app.adminProjectPage.validateProjectSavedToastMessage();
   });
 
-  test('TC-05 User books moh land unit (design with fitting)', { annotation: [{ product: Products.SelfConstruction, type: 'critical' }] as any }, async ({ page }) => {
+  test('TC-05 User books moh land unit - design with fitting and building permit', { annotation: [{ product: Products.SelfConstruction, type: 'critical' }] as any }, async ({ page }) => {
     await logStep('Step 00: Read test data relative to the service');
     const app = new WebApp(page);
     const data = readServiceData();
     const environments = readEnvironments();
-    const userId = data['with-fitting'].userId;
+    const userId = data['with-fitting-and-building-permit'].userId;
     const userPortalUrl = environments.userPortalUrl;
 
     await logStep('Step 01: Open user portal');
@@ -385,7 +385,7 @@ test.describe('Order design', () => {
     await expect(page.getByText('تهانينا!')).toBeVisible();
   });
 
-  test('TC-06 User buys a design (design with fitting and building permit)', { annotation: [{ product: Products.SelfConstruction, type: 'critical' }] as any }, async ({ page }) => {
+  test('TC-06 User buys a design with fitting and building permit', { annotation: [{ product: Products.SelfConstruction, type: 'critical' }] as any }, async ({ page }) => {
     const app = new WebApp(page);
     const data = buyDesignData.services['buy-design'];
     const userId = data['with-fitting-and-building-permit'].userId;

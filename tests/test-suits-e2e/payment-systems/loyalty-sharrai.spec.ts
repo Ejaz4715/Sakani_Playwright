@@ -102,7 +102,7 @@ test.describe('Loyalty Sharrai Program', () => {
     await app.adminLoyaltyPage.verifyActiveStatusVisible(companyName, 'نشط');
   });
 
-  test('TC-05 User buys the deal and pay', { annotation: [{ product: Products.Loyalty, type: 'critical' }] as any }, async ({ page }) => {
+  test('TC-02 User buys the deal and pay', { annotation: [{ product: Products.Loyalty, type: 'critical' }] as any }, async ({ page }) => {
     await logStep('Step 00: Read data from json relative to the service');
     const environment = readEnvironments();
     const data = readServiceData();

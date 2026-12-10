@@ -15,8 +15,7 @@ export const UserLoyaltyObjects = {
     name: 'اشتري الآن',
   },
   creditCardPaymentRadio: {
-    role: 'radio',
-    name: 'بطاقة الائتمان/الخصم ادفع باستخدام بطاقة مدى أو ماستركارد أو فيزا',
+    xpath:"//input[@id='azm_credit_card']"
   },
   continuePaymentButton: {
     role: 'button',
