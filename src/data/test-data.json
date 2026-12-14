@@ -8,22 +8,22 @@
   },
   "services": {
     "offplan-booking": {
-      "projectName": "Automation Project 20260818131335",
+      "projectName": "Automation Project Offplan 20261210145910",
       "adminUsername": "super_admin@test1-admin-sakani.housingapps.sa",
       "adminPassword": "admin",
       "developerUserId": "1023129537",
-      "sakaniUserId": "1307678904",
+      "sakaniUserId": "1300061021",
       "bookedUnitCode": "01-01-0831-14-110"
     },
     "auction-journey": {
-      "projectName": "Automation Auction 20261107235845",
+      "projectName": "Automation Auction 20261210154345",
       "adminUsername": "super_admin@test1-admin-sakani.housingapps.sa",
       "adminPassword": "admin",
       "sakaniUserId": "1300061022",
-      "auctionStartDate": "08-11-2026",
-      "auctionEndDate": "08-11-2026",
-      "auctionStartTime": "04:58",
-      "auctionEndTime": "06:58"
+      "auctionStartDate": "10-12-2026",
+      "auctionEndDate": "10-12-2026",
+      "auctionStartTime": "20:43",
+      "auctionEndTime": "22:43"
     },
     "moh-land-booking-journey": {
       "adminUsername": "super_admin@test1-admin-sakani.housingapps.sa",
@@ -44,8 +44,8 @@
       "adminUsername": "super_admin@test1-admin-sakani.housingapps.sa",
       "adminPassword": "admin",
       "sakaniUserId": "1019075926",
-      "companyName": "Automation Test Company 20261208141753",
-      "dealName": "Automation Test Deal 20261208141753"
+      "companyName": "Automation Test Company 20261210121512",
+      "dealName": "Automation Test Deal 20261210121512"
     },
     "waiting-list": {
       "developerUserId": "1023129537",
@@ -98,7 +98,7 @@
       "adminUsername": "super_admin@test1-admin-sakani.housingapps.sa",
       "adminPassword": "admin",
       "developerUserId": "1023129537",
-      "projectName": "Automation Project Offplan 20261108015323",
+      "projectName": "Automation Project Offplan 20261210161339",
       "sakaniUserId": "1300070834",
       "unit1Code": "01-01-0753-6-102",
       "unit2Code": "01-01-0753-5-101"
@@ -126,22 +126,22 @@
     "buy-design": {
       "adminUsername": "super_admin@test1-admin-sakani.housingapps.sa",
       "adminPassword": "admin",
-      "projectName": "Automation Moh Land Project 20261107224753",
+      "projectName": "Automation Moh Land Project 20261210141405",
       "designName": "TestCrew test",
       "only-design": {
         "userId": "1300065299"
       },
       "with-fitting": {
-        "userId": "1330042116"
+        "userId": "1293000004"
       },
       "with-fitting-and-building-permit": {
-        "userId": "1300065433"
+        "userId": "1344320987"
       }
     },
     "resale-of-units": {
       "developerUserId": "1023129537",
-      "projectName": "Automation Project Offplan 20261107232440",
-      "sellerUserId": "1300061022",
+      "projectName": "Automation Project Offplan 20261211173354",
+      "sellerUserId": "1300061021",
       "buyerUserId": "1300067088",
       "buyerDOB": "16051428",
       "requestNumber": "2026-11-07-0002",
@@ -365,6 +365,11 @@
     "update-balady-plus-url": {
       "projectName": "مشروع مساكن طيبة المدائن",
       "megaProjectName": "ضاحية احسان"
+    },
+    "notifications-developer-integration-services": {
+      "adminUsername": "super_admin@test1-admin-sakani.housingapps.sa",
+      "adminPassword": "admin",
+      "developerUserId": "1023129537"
     }
   }
 }

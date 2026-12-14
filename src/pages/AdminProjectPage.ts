@@ -61,9 +61,7 @@ export class AdminProjectPage {
         await adminMenuLink.waitFor({ state: 'visible', timeout: 15000 });
         await adminMenuLink.click({ timeout: 15000 });
         await this.page
-          .getByRole(AdminProjectObjects.projectsLink.role, {
-            name: AdminProjectObjects.projectsLink.name,
-          })
+          .locator(AdminProjectObjects.projectsLink.xpath)
           .click({ timeout: 15000 });
       } catch (error) {
         if (!(error instanceof Error && error.name === 'TimeoutError')) {
@@ -133,9 +131,7 @@ export class AdminProjectPage {
 
   async clickProjectsLink() {
     await this.page
-      .getByRole(AdminProjectObjects.projectsLink.role, {
-        name: AdminProjectObjects.projectsLink.name,
-      })
+      .locator(AdminProjectObjects.projectsLink.xpath)
       .click();
   }
 

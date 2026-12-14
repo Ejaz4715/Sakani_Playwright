@@ -36,12 +36,12 @@ export class BuyDesignPage {
 
     //Click on self construction service link/card
     async clickOnSelfConstructionServiceLink() {
-        const selfConstructionServiceLink = this.page.getByRole(
-            BuyDesignObjects.selfConstructionServiceLink.role,
-            { name: BuyDesignObjects.selfConstructionServiceLink.name }
+        const selfConstructionServiceLink = this.page.locator(
+            BuyDesignObjects.selfConstructionServiceLink.xpath
         );
 
         await expect(selfConstructionServiceLink).toBeVisible({ timeout: 90000 });
+        await selfConstructionServiceLink.scrollIntoViewIfNeeded();
         await selfConstructionServiceLink.click();
     }
 
@@ -125,9 +125,8 @@ export class BuyDesignPage {
 
     //Select design with fitting radio button
     async clickOnDesignWithFittingOption() {
-        const designWithFittingOption = this.page.getByText(
-            BuyDesignObjects.designWithFittingOption.text,
-            { exact: BuyDesignObjects.designWithFittingOption.exact }
+        const designWithFittingOption = this.page.locator(
+            BuyDesignObjects.designWithFittingOption.xpath
         );
 
         await expect(designWithFittingOption).toBeVisible({ timeout: 90000 });
@@ -136,10 +135,10 @@ export class BuyDesignPage {
 
     //Select design with fitting and building permit radio button
     async clickOnDesignWithFittingAndBuildingPermitOption() {
-        const designWithFittingAndBuildingPermitOption = this.page.getByText(
-            BuyDesignObjects.designWithFittingAndBuildingPermitOption.text
+        const designWithFittingAndBuildingPermitOption = this.page.locator(
+            BuyDesignObjects.designWithFittingAndBuildingPermitOption.xpath
         );
-
+        await this.page.waitForTimeout(5000);
         await expect(designWithFittingAndBuildingPermitOption).toBeVisible({ timeout: 90000 });
         await designWithFittingAndBuildingPermitOption.click();
     }
@@ -147,11 +146,11 @@ export class BuyDesignPage {
     //Check on disclamer aligmnet
     async checkAlignmentCheckbox() {
         const alignmentCheckbox = this.page.locator(
-            BuyDesignObjects.alignmentCheckbox.selector
+            BuyDesignObjects.alignmentCheckbox.xpath
         );
 
         await expect(alignmentCheckbox).toBeVisible({ timeout: 90000 });
-        await alignmentCheckbox.check();
+        await alignmentCheckbox.click();
     }
 
     

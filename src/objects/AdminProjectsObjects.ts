@@ -15,8 +15,9 @@ export const AdminProjectObjects = {
     hasText: 'المخزون الداخلي',
   },
   projectsLink: {
-    role: 'link',
-    name: 'المشاريع',
+    // role: 'link',
+    // name: 'المشاريع',
+    xpath:"//a[@href='/projects?tab=0']"
   },
   resaleRequestsLink: {
     role: 'link',

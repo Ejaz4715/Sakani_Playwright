@@ -240,7 +240,7 @@ test.describe('Offplan booking fees refund', () => {
     const page2Promise = page1.waitForEvent('popup');
     {
       const unitApp = new WebApp(page1);
-      await unitApp.projectUnitsPage.openUnitInPopup(1);
+      await unitApp.projectUnitsPage.openUnitInPopup(6);
     }
     const page2 = await page2Promise;
     {

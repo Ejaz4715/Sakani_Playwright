@@ -10,7 +10,7 @@ const readServiceData = () => DataHelper.readData().services[SERVICE];
 const readEnvironments = () => DataHelper.readData().environments;
 
 test.describe('Resale Of Units - With Unknown Buyer', () => {
-  test('TC-01 Admin creates new offplan Moh land project for relase of units with unknown buyer', { annotation: [{ product: Products.SharedProducts, type: 'critical' }] as any }, async ({ page }) => {
+  test('TC-01 Admin creates new offplan Moh land project for resale of units with unknown buyer', { annotation: [{ product: Products.SharedProducts, type: 'critical' }] as any }, async ({ page }) => {
     await logStep('Step 00: Read data from json relative to the service');
     const environment = readEnvironments();
     const data = readServiceData();
@@ -133,7 +133,7 @@ test.describe('Resale Of Units - With Unknown Buyer', () => {
     await app.adminProjectPage.validateProjectSavedToastMessage();
   });
 
-  test('TC-02 Developer adds payment schedules for relase of units with unknown buyer', { annotation: [{ product: Products.SharedProducts, type: 'critical' }] as any }, async ({ page }) => {
+  test('TC-02 Developer adds payment schedules for resale of units with unknown buyer', { annotation: [{ product: Products.SharedProducts, type: 'critical' }] as any }, async ({ page }) => {
     await logStep('Step 00: Read data from json relative to the service');
     const environment = readEnvironments();
     const data = readServiceData();
@@ -176,7 +176,7 @@ test.describe('Resale Of Units - With Unknown Buyer', () => {
     });
   });
 
-  test('TC-03 Developer approves sales contract for relase of units with unknown buyer', { annotation: [{ product: Products.SharedProducts, type: 'critical' }] as any }, async ({ page }) => {
+  test('TC-03 Developer approves sales contract for resale of units with unknown buyer', { annotation: [{ product: Products.SharedProducts, type: 'critical' }] as any }, async ({ page }) => {
     const app = new WebApp(page);
     await logStep('Step 00: Read data from json relative to the service');
     const environment = readEnvironments();
@@ -201,7 +201,7 @@ test.describe('Resale Of Units - With Unknown Buyer', () => {
     await app.developerProjectPage.verifyApprovalSuccessMessage();
   });
 
-  test('TC-04 Seller books offplan unit and pay the fees for relase of units with unknown buyer', { annotation: [{ product: Products.SharedProducts, type: 'critical' }] as any }, async ({ page }) => {
+  test('TC-04 Seller books offplan unit and pay the fees for resale of units with unknown buyer', { annotation: [{ product: Products.SharedProducts, type: 'critical' }] as any }, async ({ page }) => {
     const app = new WebApp(page);
     await logStep('Step 00: Read data from json relative to the service');
     const environment = readEnvironments();
@@ -245,7 +245,7 @@ test.describe('Resale Of Units - With Unknown Buyer', () => {
     }
   });
 
-  test('TC-05 Seller signs sales contract for relase of units with unknown buyer', { annotation: [{ product: Products.SharedProducts, type: 'critical' }] as any }, async ({ page }) => {
+  test('TC-05 Seller signs sales contract for resale of units with unknown buyer', { annotation: [{ product: Products.SharedProducts, type: 'critical' }] as any }, async ({ page }) => {
     const app = new WebApp(page);
     await logStep('Step 00: Read data from json relative to the service');
     const environment = readEnvironments();
@@ -277,7 +277,7 @@ test.describe('Resale Of Units - With Unknown Buyer', () => {
     await app.unitBookingPage.expectSalesContractSuccess();
   });
 
-  test('TC-06 Developer confirms the booking for relase of units with unknown buyer', { annotation: [{ product: Products.SharedProducts, type: 'critical' }] as any }, async ({ page }) => {
+  test('TC-06 Developer confirms the booking for resale of units with unknown buyer', { annotation: [{ product: Products.SharedProducts, type: 'critical' }] as any }, async ({ page }) => {
     const app = new WebApp(page);
     await logStep('Step 00: Read data from json relative to the service');
     const environment = readEnvironments();
@@ -327,7 +327,7 @@ test.describe('Resale Of Units - With Unknown Buyer', () => {
     }
   );
 
-  test('TC-08 Seller submits new resale request for unkown buyer', { annotation: [{ product: Products.SharedProducts, type: 'critical' }] as any }, async ({ page }) => {
+  test('TC-08 Seller submits new resale request for unknown buyer', { annotation: [{ product: Products.SharedProducts, type: 'critical' }] as any }, async ({ page }) => {
     await logStep('Step 00: Read data from json relative to the service');
     const app = new WebApp(page);
     const environment = readEnvironments();
@@ -356,10 +356,10 @@ test.describe('Resale Of Units - With Unknown Buyer', () => {
     await app.bookingPage.openBookingDetails();
     await app.resaleOfUnitsPage.clickOnResaleOfUnitsButton();
 
-    await logStep('Step 05: Select assign to unkown buyer');
+    await logStep('Step 05: Select assign to unknown buyer');
     await app.resaleOfUnitsPage.clickOnAssignWithoutBuyerOption();
 
-    await logStep('Step 06: Click on next to fainancial information');
+    await logStep('Step 06: Click on next to financial information');
     await app.resaleOfUnitsPage.clickOnNextToFinancialInfoButton();
 
     await logStep('Step 07: Select and fill resale reason and fill waiver amount');
@@ -370,14 +370,14 @@ test.describe('Resale Of Units - With Unknown Buyer', () => {
     await logStep('Step 08: Select payment method');
     await app.resaleOfUnitsPage.selectPaymentMethod();
 
-    await logStep('Step 09: Add an istallment');
+    await logStep('Step 09: Add an installment');
     await app.resaleOfUnitsPage.fillPriceAmountInputfield(100);
     await app.resaleOfUnitsPage.fillPriceAmountPercentageInputfield(100);
     await app.resaleOfUnitsPage.fillCompletionPercentageInputfield(100);
     await app.resaleOfUnitsPage.selectStatus();
     await app.resaleOfUnitsPage.clickOnAddInstallmentButton();
 
-    await logStep('Step 10: Check on desclaimer waiver then click on submit the request');
+    await logStep('Step 10: Check on declaimer waiver then click on submit the request');
     await app.resaleOfUnitsPage.clickOnDisclaimerWaiverCheckbox();
     await app.resaleOfUnitsPage.clickOnSubmitButton();
     await app.resaleOfUnitsPage.getAndSaveRequestNumber();
@@ -445,7 +445,7 @@ test.describe('Resale Of Units - With Unknown Buyer', () => {
     await app.resaleOfUnitsPage.verifyBuyerAddedToastMessage();
   });
 
-  test('TC-11 Buyer signs contract and pays waiver for relase of units with unknown buyer', { annotation: [{ product: Products.SharedProducts, type: 'critical' }] as any }, async ({ page }) => {
+  test('TC-11 Buyer signs contract and pays waiver for resale of units with unknown buyer', { annotation: [{ product: Products.SharedProducts, type: 'critical' }] as any }, async ({ page }) => {
     await logStep('Step 00: Read data from json relative to the service');
     const app = new WebApp(page);
     const environment = readEnvironments();

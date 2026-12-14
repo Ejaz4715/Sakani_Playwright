@@ -28,7 +28,7 @@ test.describe('OffPlan unit basket - Multiple units booking ', () => {
   let unit1Code: string;
   let unit2Code: string;
 
-  test('TC-01 Admin adds a new offplan project for (unit basket mulitple booking) ', { annotation: [{ product: Products.DigitarDeveloper, type: 'critical' }] as any }, async ({ page }) => {
+  test('TC-01 Admin adds a new offplan project for unit basket mulitple booking', { annotation: [{ product: Products.DigitarDeveloper, type: 'critical' }] as any }, async ({ page }) => {
     await logStep('Step 00: Read data from json relative to the service');
     const environment = readEnvironments();
     const data = readServiceData();
@@ -153,8 +153,8 @@ test.describe('OffPlan unit basket - Multiple units booking ', () => {
     await logStep('Step 10: Activate multiple units booking for non-beneficiary > Verify setting is saved');
     await page.keyboard.press('PageDown');
     await waitAndClick(page.locator("//span[contains(text(), 'إعدادات المشاريع')]"));
-    await waitAndClick(page.locator('//mat-tab-body[1]/div/div/form/div[2]/div[4]/div[2]/div/div[2]/div[5]/mat-slide-toggle[1]/div/button'));
-    await waitAndClick(page.locator('//mat-tab-body[1]/div/div/form/div[2]/div[4]/div[2]/div/div[2]/div[5]/mat-slide-toggle[2]/div/button'));
+    await waitAndClick(page.locator("//label[text()=' تفعيل الحجز المتعدد في سكني (الويب، تطبيقات الهاتف المحمول) ']"));
+    await waitAndClick(page.locator("//label[text()=' تفعيل الحجز المتعدد في بوابة شركاء ']"));
     await waitAndFill(page.locator("input[formcontrolname='maximum_booking_per_non_beneficiary']"), '5');
     await page.keyboard.press('PageDown');
     await app.adminProjectPage.clickSaveButton();
@@ -162,7 +162,7 @@ test.describe('OffPlan unit basket - Multiple units booking ', () => {
     expect(await page.locator("input[formcontrolname='maximum_booking_per_non_beneficiary']").inputValue()).toEqual('5');
   });
 
-  test('TC-02 Developer approves sales contract', { annotation: [{ product: Products.DigitarDeveloper, type: 'critical' }] as any }, async ({ page }) => {
+  test('TC-02 Developer approves sales contract for unit basket', { annotation: [{ product: Products.DigitarDeveloper, type: 'critical' }] as any }, async ({ page }) => {
     await logStep('Step 00: Read data from json relative to the service');
     const data = readServiceData();
     const environments = readEnvironments();
