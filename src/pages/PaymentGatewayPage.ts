@@ -18,7 +18,7 @@ export class PaymentGatewayPage {
     // const madaPaymentTitle = this.page.getByTitle(UnitBookingObjects.madaPaymentTitle.title);
     // await expect(madaPaymentTitle).toBeVisible({ timeout: 120000 });
     // await this.click(madaPaymentTitle);
-    const continueToSavePaymentButton = this.page.getByXPath(UnitBookingObjects.continueToSavePaymentButton.xpath);
+    const continueToSavePaymentButton = this.page.locator(UnitBookingObjects.continueToSavePaymentButton.xpath);
     await expect(continueToSavePaymentButton).toBeVisible({ timeout: 120000 });
     await this.click(continueToSavePaymentButton);
 

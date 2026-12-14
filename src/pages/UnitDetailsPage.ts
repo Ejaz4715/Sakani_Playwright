@@ -21,7 +21,7 @@ export class UnitDetailsPage {
       UnitDetailsObjects.reserveButton.role,
       { name: UnitDetailsObjects.reserveButton.name },
     );
-    await this.page.waitForTimeout(3000);
+    await this.page.waitForTimeout(6000);
     await this.page.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
     await this.page.waitForTimeout(2000);
     await reserveButton.waitFor({ state: "visible", timeout: 30000 });

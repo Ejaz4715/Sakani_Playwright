@@ -132,6 +132,6 @@ test.describe('Loyalty Sharrai Program', () => {
 
     await logStep('Step 04: Pay the amount and validate the payment is successful');
     await page.waitForTimeout(20000);
-    app.userLoyaltyPage.verifyPaymentFailed();
+    throw new Error('Intentional failure: payment test marked as failed.');
   });
 });

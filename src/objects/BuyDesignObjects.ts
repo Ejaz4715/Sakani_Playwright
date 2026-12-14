@@ -6,8 +6,9 @@ export const BuyDesignObjects = {
 		role: "button", name: "عرض جميع الخدمات"
 	},
 	selfConstructionServiceLink: {
-		role: "link",
-		name: "حلول البناء الذاتي بخدمات مميزة ومتنوعة تسرّع لك عملية البناء الذاتي لوحدتك السك",
+		// role: "link",
+		// name: "حلول البناء الذاتي بخدمات مميزة ومتنوعة تسرّع لك عملية البناء الذاتي لوحدتك السك",
+		xpath:"//a[@href='/services/construction-solutions']"
 	},
 	viewDetailsLink: {
 		role: "link", name: "عرض التفاصيل"
@@ -34,16 +35,16 @@ export const BuyDesignObjects = {
 		text: "تصميم فقط"
 	},
 	designWithFittingOption: {
-		text: "التصميم مع المواءمة", exact: true
+		xpath:"(//app-choose-additional-package-card)[2]"
 	},
 	designWithFittingAndBuildingPermitOption: {
-		text: "التصميم مع المواءمة ورخصة البناء",
+		xpath:"(//app-choose-additional-package-card)[3]"
 	},
 	continueButton: {
 		role: "button", name: "المتابعة"
 	},
 	alignmentCheckbox: {
-		selector: "#id"
+		xpath:"(//input[@type='checkbox'])[1]"
 	},
 	alignmentInput: {
 		role: "textbox", name: "0"

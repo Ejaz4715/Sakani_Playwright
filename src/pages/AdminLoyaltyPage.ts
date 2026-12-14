@@ -15,7 +15,7 @@ export class AdminLoyaltyPage {
   }
 
   async clickManagePartners() {
-    const managePartnersLink = this.page.getByRole(AdminLoyaltyObjects.managePartnersLink.role, { name: AdminLoyaltyObjects.managePartnersLink.name });
+    const managePartnersLink = this.page.locator(AdminLoyaltyObjects.managePartnersLink.xpath);
     await managePartnersLink.click();
   }
 

@@ -4,8 +4,9 @@ export const AdminLoyaltyObjects = {
     text: 'برنامج شراي',
   },
   managePartnersLink: {
-    role: 'link',
-    name: 'إدارة الشركاء',
+    // role: 'link',
+    // name: 'إدارة الشركاء',
+    xpath:"//a[@href='/loyalty/promoters']"
   },
   addPartnerLink: {
     role: 'link',

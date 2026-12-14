@@ -157,7 +157,7 @@ test.describe('Order design', () => {
     await app.adminProjectPage.validateProjectSavedToastMessage();
   });
 
-  test('TC-02 User books moh land unit - design with fitting', { annotation: [{ product: Products.SelfConstruction, type: 'critical' }] as any }, async ({ page }) => {
+  test('TC-03 User books moh land unit - design with fitting', { annotation: [{ product: Products.SelfConstruction, type: 'critical' }] as any }, async ({ page }) => {
     await logStep('Step 00: Read test data relative to the service');
     const app = new WebApp(page);
     const data = readServiceData();
@@ -192,7 +192,7 @@ test.describe('Order design', () => {
     await expect(page.getByText('تهانينا!')).toBeVisible();
   });
 
-  test('TC-03 User buys a design with fitting option', { annotation: [{ product: Products.SelfConstruction, type: 'critical' }] as any }, async ({ page }) => {
+  test('TC-04 User buys a design with fitting option', { annotation: [{ product: Products.SelfConstruction, type: 'critical' }] as any }, async ({ page }) => {
     await logStep('Step 00: Read data from json relative to the service');
     const app = new WebApp(page);
     const data = readServiceData();
@@ -247,7 +247,7 @@ test.describe('Order design', () => {
     await designApp.buyDesignPage.verifyPaymentSuccess();
   });
 
-  test('TC-04 Admin adds Moh land project - design with fitting and building permit', { annotation: [{ product: Products.SelfConstruction, type: 'critical' }] as any }, async ({ page }) => {
+  test('TC-05 Admin adds Moh land project - design with fitting and building permit', { annotation: [{ product: Products.SelfConstruction, type: 'critical' }] as any }, async ({ page }) => {
     await logStep('Step 00: Read test data relative to the service');
     const app = new WebApp(page);
     const environment = readEnvironments();
@@ -350,7 +350,7 @@ test.describe('Order design', () => {
     await app.adminProjectPage.validateProjectSavedToastMessage();
   });
 
-  test('TC-05 User books moh land unit - design with fitting and building permit', { annotation: [{ product: Products.SelfConstruction, type: 'critical' }] as any }, async ({ page }) => {
+  test('TC-06 User books moh land unit - design with fitting and building permit', { annotation: [{ product: Products.SelfConstruction, type: 'critical' }] as any }, async ({ page }) => {
     await logStep('Step 00: Read test data relative to the service');
     const app = new WebApp(page);
     const data = readServiceData();
@@ -385,7 +385,7 @@ test.describe('Order design', () => {
     await expect(page.getByText('تهانينا!')).toBeVisible();
   });
 
-  test('TC-06 User buys a design with fitting and building permit', { annotation: [{ product: Products.SelfConstruction, type: 'critical' }] as any }, async ({ page }) => {
+  test('TC-07 User buys a design with fitting and building permit', { annotation: [{ product: Products.SelfConstruction, type: 'critical' }] as any }, async ({ page }) => {
     const app = new WebApp(page);
     const data = buyDesignData.services['buy-design'];
     const userId = data['with-fitting-and-building-permit'].userId;
