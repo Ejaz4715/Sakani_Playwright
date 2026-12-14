@@ -1,0 +1,11 @@
+{
+  "data": {
+    "attributes": {
+      "action": "beneficiary_login",
+      "identifier": "national_id_number",
+      "recaptcha_challenge": "XXXX.DUMMY.TOKEN.XXXX",
+      "recaptcha_type": "turnstile",
+      "site_key": "1x00000000000000000000BB"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "registration": {
+    "national_id_number": "",
+    "phone_number": "",
+    "email": "",
+    "recaptcha_auth_token": "",
+    "request_id": "",
+    "iam_token": "",
+    "full_name": "",
+    "encrypted_national_id_number": "",
+    "otp_uuid": ""
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "data": {
+    "attributes": {
+      "email_address": "email_address",
+      "phone_number": "phone_number"
+    }
+  },
+  "recaptcha_auth_token": "recaptcha_auth_token"
+}
