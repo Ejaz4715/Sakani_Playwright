@@ -6,6 +6,17 @@
     "sayalUrl": "https://test-sayal.housingapps.sa/auth/Login"
   },
   "services": {
+    "eligibility-utilization": {
+      "sakaniUserNoProgress": "1293000004",
+      "sakaniUserActiveOffplanBooking": "1293000006",
+      "sakaniUserActiveOffplanPrivateLandBooking": "1293000008",
+      "sakaniUserActiveMohLandBooking": "1293000009",
+      "sakaniUserActiveFinancingApplication": "1293000003",
+      "sakaniUserSignedRedfContract": "1293000000",
+      "sakaniUserSignedOffplanSubsidyContract": "1293000010",
+      "sakaniUserSignedMohLandSubsidyContract": "1293000011",
+      "sakaniUserNonEligible": "1874398433"
+    },
     "offplan-booking": {
       "projectName": "Automation Project Offplan 20261122154709",
       "adminUsername": "super_admin@test1-admin-sakani.housingapps.sa",

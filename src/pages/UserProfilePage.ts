@@ -2,6 +2,7 @@ import { Page, Locator, expect } from '@playwright/test';
 import { BasePage, APP_READY_TIMEOUT } from './BasePage';
 import { PROFILE_ROUTES } from '@data/testData';
 import { UserProfileObjects } from '@objects/UserProfileObjects';
+import { EligibilityUtilizationObjects } from '@objects/EligibilityUtilizationObjects';
 
 /**
  * The account portal's non-Activities pages
@@ -145,6 +146,13 @@ export class UserProfilePage extends BasePage {
 
   async openDashboard(): Promise<void> {
     await this.openRoute(PROFILE_ROUTES.dashboard, this.startServiceButton.first());
+  }
+
+  async verifyUtilizationMessage(message: { title: string; description: string }): Promise<Locator> {
+    const banner = this.page.locator(EligibilityUtilizationObjects.banner).filter({ hasText: message.title });
+    await expect(banner).toContainText(message.title);
+    await expect(banner).toContainText(message.description);
+    return banner;
   }
 
   async openMyInformation(): Promise<void> {
